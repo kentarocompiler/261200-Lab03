@@ -52,7 +52,7 @@ public class Patient {
             this.weight = 60; // average Thai weight
         }
 
-        if (bloodGroup != null && (bloodGroup.equals("A") || bloodGroup.equals("B") || bloodGroup.equals("AB") || bloodGroup.equals("O"))) {
+        if (bloodGroup != null && (bloodGroup.equals("A") || bloodGroup.equals("B") || bloodGroup.equals("AB") || bloodGroup.equals("O"))) { //Accept only A or B or AB or O
             this.bloodGroup = bloodGroup;
         } else {
             this.bloodGroup = "Unknown";
@@ -69,7 +69,7 @@ public class Patient {
 
 
 
-
+    //getter method
     public int getId(){
         return id;
     }
